@@ -112,7 +112,13 @@ def print_vocab_version(con):
 
 
 def build_json_schemas(
-    db_url, out_dir, tables, inline_small_enums, small_enum_max_size, field_concept_csvs, required_only
+    db_url,
+    out_dir,
+    tables,
+    inline_small_enums,
+    small_enum_max_size,
+    field_concept_csvs,
+    required_only,
 ):
     # Import generator
     from omop_schema_builder import write_schema_files

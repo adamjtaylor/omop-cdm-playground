@@ -248,7 +248,7 @@ def build_table_schema(
         # Skip nullable columns if required_only is True
         if required_only and c["nullable"]:
             continue
-            
+
         prop = {
             "type": (
                 c["json_type"] if c["nullable"] is False else [c["json_type"], "null"]
